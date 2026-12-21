@@ -1,0 +1,57 @@
+{
+  "name": "seo-neo-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SEO and AI-search checks for source code, builds and production. Deterministic, no LLM.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "seo-neo-doctor": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "vocab": "node scripts/build-vocab.ts"
+  },
+  "dependencies": {
+    "htmlparser2": "^12.0.0",
+    "oxc-parser": "^0.163.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheVilfer/seo-neo-doctor.git"
+  },
+  "homepage": "https://github.com/TheVilfer/seo-neo-doctor#readme",
+  "bugs": "https://github.com/TheVilfer/seo-neo-doctor/issues",
+  "keywords": [
+    "seo",
+    "geo",
+    "ai-search",
+    "lint",
+    "nextjs",
+    "astro",
+    "json-ld",
+    "sitemap",
+    "robots-txt",
+    "cli"
+  ]
+}
